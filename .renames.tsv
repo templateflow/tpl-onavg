@@ -1,0 +1,11 @@
+old_path	new_path
+tpl-onavg_hemi-L_den-10k_desc-cortex_dparc.label.gii	tpl-onavg_hemi-L_den-10k_desc-cortex_mask.label.gii
+tpl-onavg_hemi-L_den-164k_desc-cortex_dparc.label.gii	tpl-onavg_hemi-L_den-164k_desc-cortex_mask.label.gii
+tpl-onavg_hemi-L_den-41k_desc-cortex_dparc.label.gii	tpl-onavg_hemi-L_den-41k_desc-cortex_mask.label.gii
+tpl-onavg_hemi-R_den-10k_desc-cortex_dparc.label.gii	tpl-onavg_hemi-R_den-10k_desc-cortex_mask.label.gii
+tpl-onavg_hemi-R_den-164k_desc-cortex_dparc.label.gii	tpl-onavg_hemi-R_den-164k_desc-cortex_mask.label.gii
+tpl-onavg_hemi-R_den-41k_desc-cortex_dparc.label.gii	tpl-onavg_hemi-R_den-41k_desc-cortex_mask.label.gii
+tpl-onavg_space-fsLR_hemi-L_den-10k_sphere.surf.gii	tpl-onavg_hemi-L_space-fsLR_den-10k_sphere.surf.gii
+tpl-onavg_space-fsLR_hemi-L_den-41k_sphere.surf.gii	tpl-onavg_hemi-L_space-fsLR_den-41k_sphere.surf.gii
+tpl-onavg_space-fsLR_hemi-R_den-10k_sphere.surf.gii	tpl-onavg_hemi-R_space-fsLR_den-10k_sphere.surf.gii
+tpl-onavg_space-fsLR_hemi-R_den-41k_sphere.surf.gii	tpl-onavg_hemi-R_space-fsLR_den-41k_sphere.surf.gii
